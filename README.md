@@ -505,25 +505,3 @@ python3 -m http.server 8080
 | MongoDB | 100m | 500m | 256Mi | 512Mi |
 
 ---
-
-## 🤝 Katkıda Bulunma
-
-1. Bu depoyu fork edin
-2. Feature branch oluşturun (`git checkout -b feature/yeni-ozellik`)
-3. Değişikliklerinizi commit edin (`git commit -m 'Yeni özellik eklendi'`)
-4. Branch'i push edin (`git push origin feature/yeni-ozellik`)
-5. Pull Request açın
-
----
-
-## 📄 Lisans
-
-Bu proje eğitim amaçlı geliştirilmiştir.
-
----
-
-## 👤 Geliştirici
-
-**Proje**: Bugün Ne Öğrendim? — Günlük Mikro-Blog  
-**Kurs**: Kubernetes ve Container Yönetimi  
-**Tarih**: 2026
